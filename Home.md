@@ -24,7 +24,13 @@ T.B.D.
 ## ldac raw data frame
 
 * [pack_raw_data_frame_ldac()](https://android.googlesource.com/platform/external/libldac/+/94704431a4da8fbf32cb7c2f964d7aeb140300b9/src/pack_ldac.c#422)
-* audio blocks : MONO:1, DUAL_CHANNEL:2, STEREO:1
+* frame : 23-165 bytes (in BT) . frame length は p_cfg->frame_length に設定されてる。
+
+```
+[audio block] .. [audio block][alignment]
+```
+
+* audio block num : MONO:1, DUAL_CHANNEL:2, STEREO:1
 
 ```
 /* channel_config_index.
@@ -43,15 +49,6 @@ DECLFUNC const char gaa_block_setting_ldac[LDAC_NCHCONFIGID][LDAC_MAXNCH+2]=
     {0, 0, 0},
 };
 ```
-
-* frame_length : p_cfg->frame_length 
-
-```
-[audio block] ... [audio block] [alignment]
-total frame length : frame_length [bytes]
-```
-
-
 ```
 /* The structure for the configuration of LDAC. */
 typedef struct _st_ldacbt_config
@@ -62,7 +59,6 @@ typedef struct _st_ldacbt_config
     int frmlen_1ch;  /* ldac frame length per channel */
 } LDACBT_CONFIG, * P_LDACBT_CONFIG;
 ```
-
 ```
 DECLFUNC const LDACBT_CONFIG tbl_ldacbt_config[] = {
 /*
