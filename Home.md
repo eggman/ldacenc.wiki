@@ -24,7 +24,7 @@ T.B.D.
 ## ldac raw data frame
 
 * [pack_raw_data_frame_ldac()](https://android.googlesource.com/platform/external/libldac/+/94704431a4da8fbf32cb7c2f964d7aeb140300b9/src/pack_ldac.c#422)
-* audio blocks : MONO, DUAL_CHANNEL, STEREO
+* audio blocks : MONO:1, DUAL_CHANNEL:2, STEREO:1
 
 ```
 /* channel_config_index.
@@ -48,5 +48,6 @@ DECLFUNC const char gaa_block_setting_ldac[LDAC_NCHCONFIGID][LDAC_MAXNCH+2]=
 
 ```
 [audio block] ... [audio block] [alignment]
+total frame length : frame_length [bytes]
 ```
 
