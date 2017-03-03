@@ -19,7 +19,39 @@
 
 * [pack_audio_block_ldac()](https://android.googlesource.com/platform/external/libldac/+/94704431a4da8fbf32cb7c2f964d7aeb140300b9/src/pack_ldac.c#363)
 
-T.B.D.
+```
+MONO, DUAL
+[band_info][gradient][spectrum][residual]
+
+STEREO
+[band_info][gradient][spectrum][residual][spectrum][residual]
+```
+
+```
+band_info 5bits
+ LDAC_NBANDBITS         4bits
+ LDAC_FLAGBITS          1bits
+```
+
+```
+gradient 29bits or 17bits
+
+MODE0
+ LDAC_GRADMODEBITS 2
+ LDAC_GRADQU0BITS  6
+ LDAC_GRADQU0BITS  6
+ LDAC_GRADOSBITS   5
+ LDAC_GRADOSBITS   5
+ LDAC_NADJQUBITS   5
+
+MODE1
+ LDAC_GRADMODEBITS 2
+ LDAC_GRADQU1BITS  5
+ LDAC_GRADOSBITS   5
+ LDAC_NADJQUBITS   5
+```
+
+
 
 ## ldac raw data frame
 
