@@ -21,10 +21,10 @@
 
 ```
 MONO, DUAL
-[band_info][gradient][spectrum][residual]
+[band_info][gradient][scale_factor][spectrum][residual]
 
 STEREO
-[band_info][gradient][spectrum][residual][spectrum][residual]
+[band_info][gradient][scale_factor][spectrum][residual][scale_factor][spectrum][residual]
 ```
 
 ```
