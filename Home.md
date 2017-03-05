@@ -51,6 +51,44 @@ MODE1
  LDAC_NADJQUBITS   5
 ```
 
+```
+scale_factor_0
+
+LDAC_SFCBLENBITS
+LDAC_IDSFBITS
+LDAC_SFCWTBLBITS
+p_ac->sfc_bitlen
+hc_len_ldac(p_hcsf->p_tbl+dif) ?*nqu
+```
+
+```
+scale_factor1
+
+LDAC_SFCBLENBITS ?
+LDAC_IDSFBITS ?*nqu
+
+or
+
+LDAC_SFCBLENBITS ?
+LDAC_IDSFBITS ?
+LDAC_SFCWTBLBITS ?
+p_ac->sfc_bitlen ?*nqu
+```
+
+```
+scale_factor_2
+
+LDAC_SFCBLENBITS
+hc_len_ldac(p_hcsf->p_tbl+dif) ?*nqu
+```
+
+```
+scale_factor
+
+[sfc_mode][scale_factor0]
+[sfc_mode][scale_factor1]
+[sfc_mode][scale_factor2]
+```
 
 
 ## ldac raw data frame
