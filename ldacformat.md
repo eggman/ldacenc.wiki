@@ -1,4 +1,4 @@
-#LDAC format
+# LDAC format
 
 
 ## ldac header
@@ -10,7 +10,14 @@
 3 LDAC_SAMPLERATE
 2 LDAC_CHCONFIG2
 9 LDAC_FRAMELEN2
-2 LDAC_FRAMESTART
+2 LDAC_FRAMESTAT
+
+Example
+(8 10101010)
+(3 001)
+(2 10)
+(9 001101010)
+(2 00)
 ```
 
 ## ldac audio block
@@ -29,6 +36,10 @@ STEREO
 band_info 5bits
  LDAC_NBANDBITS         4bits
  LDAC_FLAGBITS          1bits
+
+Example
+(4 1000)
+(1 0)
 ```
 
 ```
@@ -47,6 +58,14 @@ MODE1
  LDAC_GRADQU1BITS  5
  LDAC_GRADOSBITS   5
  LDAC_NADJQUBITS   5
+
+Example
+(2 00)
+(6 001110)
+(6 011001)
+(5 01110)
+(5 11111)
+(5 00010)
 ```
 
 ```
@@ -57,6 +76,36 @@ LDAC_IDSFBITS
 LDAC_SFCWTBLBITS
 p_ac->sfc_bitlen
 hc_len_ldac(p_hcsf->p_tbl+dif) ?*nqu
+
+Example
+(1 0)
+(2 01)
+(5 10010)
+(3 101)
+(4 0000)
+(2 10)
+(4 0000)
+(5 00110)
+(6 001111)
+(7 0010011)
+(6 001110)
+(5 00101)
+(4 0001)
+(2 11)
+(2 11)
+(2 01)
+(2 01)
+(2 10)
+(2 10)
+(2 11)
+(2 01)
+(2 01)
+(2 10)
+(2 01)
+(2 01)
+(2 01)
+(2 11)
+(2 01)
 ```
 
 ```
