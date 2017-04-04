@@ -3,10 +3,11 @@ LDAC encode
 
 * Read PCM
 * MDCT
+* Quantize
 
 # Read PCM
-* 入力
-* 出力
+* 入力 API
+* 出力 p_sfinfo->ap_ac[ich]->p_acsub->a_time
 
 ```
     if (format == LDAC_SMPL_FMT_S16) {
@@ -31,3 +32,12 @@ SCALAR a_time[LDAC_MAXLSU*LDAC_NFRAME];
 SCALAR a_spec[LDAC_MAXLSU];
 
 ```
+
+# Quantize
+* 入力 スペクトル a_spec
+* 出力 スペクトル a_qspec
+
+
+
+
+
