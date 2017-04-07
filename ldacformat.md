@@ -130,7 +130,7 @@ hc_len_ldac(p_hcsf->p_tbl+dif) ?*nqu
 ```
 
 ```
-scale_factor
+scale_factor  variable length (about 100-160 bits)
 
 [sfc_mode][scale_factor0]
 [sfc_mode][scale_factor1]
