@@ -5,6 +5,16 @@ LDAC encode
 * MDCT
 * Quantize
 
+# エンコードの概要
+* ヘッダ 固定長を生成
+* MDCTをおこないspectrumを生成
+* band_info 固定長を生成
+* spectrumから gradient を生成 gradientは17 or 29 bitsのどちらか
+* spectrumから scalefactor を生成 scalefactor は 100-160 bitsぐらい (観測結果より)
+* 残りの領域をspectrumに割り当てる。 情報を間引いて残り領域ぴったりぐらいになるように生成する。　あまりは0-20bitsぐらい (観測結果より）
+* 最後にbit列に変換する。
+
+
 # Read PCM
 * 単位 １サンプル
 * 入力 引数 pp_pcm
