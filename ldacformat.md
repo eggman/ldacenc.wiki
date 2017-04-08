@@ -69,13 +69,7 @@ Example
 ```
 
 ```
-scale_factor_0
-
-LDAC_SFCBLENBITS
-LDAC_IDSFBITS
-LDAC_SFCWTBLBITS
-p_ac->sfc_bitlen
-hc_len_ldac(p_hcsf->p_tbl+dif) ?*nqu
+scale_factor
 
 Example
 (1 0)
@@ -83,6 +77,7 @@ Example
 (5 10010)
 (3 101)
 (4 0000)
+diff
 (2 10)
 (4 0000)
 (5 00110)
