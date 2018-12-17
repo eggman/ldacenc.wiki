@@ -72,14 +72,13 @@ Example
 scale_factor
 
 Example
-(1 0)
-(2 01)
-(5 10010)
-(3 101)
-(4 0000)
-diff
-(2 10)
-(4 0000)
+(1 0) mode
+(2 01) blen
+(5 10010) idsf
+(3 101) sfcwtbl
+(4 0000) val0
+(2 10) diff 0
+(4 0000) diff 1
 (5 00110)
 (6 001111)
 (7 0010011)
@@ -129,7 +128,6 @@ scale_factor  variable length (about 100-160 bits)
 
 [sfc_mode][scale_factor0]
 [sfc_mode][scale_factor1]
-[sfc_mode][scale_factor2]
 ```
 
 
